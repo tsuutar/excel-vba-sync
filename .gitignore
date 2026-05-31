@@ -1,0 +1,71 @@
+# ===========================
+# Project-specific
+# ===========================
+
+# Excel workbook (バイナリ; vba_src/ が正とする)
+*.xlsm
+*.xlsb
+
+# push 時の自動バックアップ
+vba_backup/
+*.bak
+
+# ログ出力
+logs/
+
+# pull 時の一時フォルダ
+*._tmp_export/
+
+# vba_src（pull で生成されるため .gitkeep のみ追跡）
+vba_src/**
+!vba_src/**/
+!vba_src/**/.gitkeep
+
+# ===========================
+# Python
+# ===========================
+
+# Byte-compiled / optimized
+__pycache__/
+*.py[codz]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Installer logs
+pip-log.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.pytest_cache/
+
+# Type checkers
+.mypy_cache/
+.pytype/
+.pyre/
+
+# Ruff
+.ruff_cache/
+
+# ===========================
+# IDE / Editor
+# ===========================
+
+# Visual Studio Code
+# .vscode/
+
+# PyCharm / JetBrains
+# .idea/
